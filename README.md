@@ -5,7 +5,7 @@
 <h1 align="center">EdgeControl</h1>
 
 <p align="center">
-  Turn the edges and corners of your MacBook Force Touch trackpad into tactile hardware sliders and quick shortcuts — built in pure Swift.
+  Trackpad hot corners and edge sliders for macOS — turn the edges and corners of your MacBook Force Touch trackpad into tactile hardware sliders and quick shortcuts in pure Swift.
 </p>
 
 <p align="center">
@@ -79,7 +79,7 @@ Map **Left**, **Top**, and **Right** edges independently from the menu bar popov
 | **Top** | `y ≥ 0.94` (horizontal slide) | Keyboard Backlight |
 | **Right** | `x ≥ 0.96` (vertical slide) | System Sound |
 
-### 4 Double-Tap Corners (16 Built-In Actions)
+### 4 Double-Tap Trackpad Hot Corners (16 Built-In Actions)
 Double-tap any `12%` corner (`[TL]`, `[TR]`, `[BL]`, `[BR]`), with a `0.4s` post-keypress cooldown on bottom corners so palms/thumbs never misfire while typing.
 
 | Corner | Out-of-the-Box Default |
